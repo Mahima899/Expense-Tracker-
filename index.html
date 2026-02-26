@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Expense Tracker</title>
+  <link rel="stylesheet" href="tracker.css">
+</head>
+<body>
+
+<div class="header">
+  <h1>💰 Expense Tracker</h1>
+  <p>Manage Your Income & Expenses Smartly</p>
+  <div class="date-box" id="today"></div>
+</div>
+
+<div class="balance-card">
+  <h2>💲 Current Balance</h2>
+  <h1>₹ <span id="balance">0</span></h1>
+</div>
+
+<div class="main">
+
+  <!-- LEFT -->
+  <div class="card">
+
+    <h3>➕ Add Transaction</h3>
+
+    <input type="text" id="text" placeholder="Description">
+
+    <input type="number" id="amount" placeholder="Amount">
+
+    <select id="type">
+      <option value="income">Income</option>
+      <option value="expense">Expense</option>
+    </select>
+
+    <input type="date" id="date">
+
+    <button id="addBtn">+ Add Transaction</button>
+
+    <div class="totals">
+      <div class="income">
+        Total Income<br>
+        ₹ <span id="income">0</span>
+      </div>
+
+      <div class="expense">
+        Total Expense<br>
+        ₹ <span id="expense">0</span>
+      </div>
+    </div>
+
+    <div class="remaining">
+      Remaining ₹ <span id="balance2">0</span>
+    </div>
+
+  </div>
+
+  <!-- RIGHT -->
+  <div class="card">
+
+    <h3>📊 Transaction History</h3>
+
+    <ul id="list"></ul>
+
+    <button class="clear" onclick="clearAll()">Clear All</button>
+
+  </div>
+
+</div>
+
+
+<script src="main..js"></script>
+</body>
+</html>
